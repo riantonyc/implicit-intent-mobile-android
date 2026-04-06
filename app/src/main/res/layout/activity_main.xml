@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="10dp"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:id="@+id/intent_menu"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintHeight_percent="0.5"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Telepon"
+                app:icon="@drawable/call_24px"
+                android:onClick="tampilTelepon" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="SMS"
+                app:icon="@drawable/sms_24px"
+                android:onClick="tampilSms" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Kalender"
+                app:icon="@drawable/calendar_month_24px"
+                android:onClick="tampilKalender" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Browser"
+                app:icon="@drawable/language_24px"
+                android:onClick="tampilBrowser" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Kalkulator"
+                app:icon="@drawable/calculate_24px"
+                android:onClick="tampilKalkulator" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Kontak"
+                app:icon="@drawable/contacts_24px"
+                android:onClick="tampilKontak" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Galeri"
+                app:icon="@drawable/gallery_thumbnail_24px"
+                android:onClick="tampilGaleri" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="WiFi"
+                app:icon="@drawable/wifi_24px"
+                android:onClick="tampilWifi" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sound"
+                app:icon="@drawable/volume_up_24px"
+                android:onClick="tampilSound" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Airplane Mode"
+                app:icon="@drawable/flight_24px"
+                android:onClick="tampilAirplane" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Aplikasi"
+                app:icon="@drawable/settings_24px"
+                android:onClick="tampilAplikasi" />
+
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bluetooth"
+                app:icon="@drawable/bluetooth_24px"
+                android:onClick="tampilBluetooth" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <ImageView
+        android:id="@+id/img_footer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:src="@drawable/gedung_baru_scaled_e1648604712820"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/intent_menu" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
